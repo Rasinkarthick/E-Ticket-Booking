@@ -7,13 +7,13 @@
     "frontend"
   ],
   "scripts": {
-    "build": "npm --prefix frontend run build",
-    "build:frontend": "npm --prefix frontend run build",
-    "start": "node backend/server.js",
-    "start:backend": "npm --prefix backend start",
-    "start:frontend": "npm --prefix frontend dev",
-    "dev:backend": "npm --prefix backend dev",
-    "dev:frontend": "npm --prefix frontend dev",
+    "build": "node init && npm --prefix frontend run build",
+    "build:frontend": "node init && npm --prefix frontend run build",
+    "start": "node init && node backend/server.js",
+    "start:backend": "node init && npm --prefix backend start",
+    "start:frontend": "node init && npm --prefix frontend dev",
+    "dev:backend": "node init && npm --prefix backend dev",
+    "dev:frontend": "node init && npm --prefix frontend dev",
     "seed": "npm --prefix backend run seed"
   },
   "dependencies": {
